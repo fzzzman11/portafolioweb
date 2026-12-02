@@ -5,7 +5,6 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // Pega el enlace de ALFITELL solo si la empresa te autoriza a publicarlo
 const ALFITELL_URL = '';
 const GH = 'https://github.com/fzzzman11/';
-<<<<<<< HEAD
 // Cada proyecto puede tener una o varias capturas en assets/.
 // La primera imagen es la portada y las demás aparecen como miniaturas.
 const projects = [
@@ -15,26 +14,16 @@ const projects = [
  {name:'Shadow-HoneyLog', side:'def', cat:'Defensa', images:['assets/honeylog.png'], alt:'Reporte de intentos de acceso SSH de Shadow-HoneyLog', short:'Honeypot SSH con reportes de intentos de acceso.', text:'Registra intentos fallidos de acceso SSH y genera un reporte con las direcciones IP y usuarios más repetidos.', tags:['Bash','Linux'], url:GH+'honeylog'},
  {name:'WiFi Audit Lab', side:'off', cat:'Auditoría', images:['assets/auditorwifi1.png','assets/auditorwifi2.png','assets/auditorwifi3.png','assets/auditorwifi4.png','assets/auditorwifi5.png'], alt:'Interfaz de auditoría WiFi Audit Lab', short:'Interfaz guiada para auditoría WPA/WPA2 en laboratorio.', text:'Aplicación académica que guía las fases de una auditoría con aircrack-ng, solo para redes propias o autorizadas.', tags:['Python','PyQt6','Linux','aircrack-ng'], url:GH+'wifi-audit-gui'},
  {name:'SENATEVIL', side:'off', cat:'Auditoría', images:['assets/senatevil.png'], alt:'Menú de la herramienta SENATEVIL en la terminal', short:'Kit de auditoría para sistemas Linux desde la terminal.', text:'Menú interactivo para revisar usuarios, permisos, registros, puertos e integridad de archivos, con informes en TXT y HTML.', tags:['Bash','Linux'], url:GH+'Kit-herramientas---Ciberseguridad'}
-=======
-const projects = [
- {name:'ALFITELL', side:'def', cat:'Desarrollo', short:'Plataforma web de inventario, instalaciones y finanzas.', text:'Sistema de gestión con módulos de inventario, clientes, instalaciones, gastos, pagos, reportes en tiempo real y usuarios con permisos por rol. Incluye un escáner de códigos de barras que usa la cámara del celular o la computadora.', tags:['React','Node.js','PostgreSQL','JavaScript','HTML','CSS'], url:ALFITELL_URL},
- {name:'Auditor de rendimiento web', side:'off', cat:'Auditoría', short:'Analiza APIs, experiencia de usuario y bloqueos de interfaz.', text:'Herramienta para aplicaciones Angular. Mide tiempos de respuesta de cada API y TTFB, revisa el tamaño del DOM, la memoria y los recursos pesados, y detecta bloqueos de la interfaz de más de 50 ms.', tags:['Python','JavaScript']},
- {name:'NetGuard-IDS', side:'def', cat:'Defensa', short:'Detección de intrusiones con alertas en tiempo real.', text:'Detecta escaneos de puertos (SYN, UDP, XMAS y Null) y floods ICMP y HTTP, y muestra las alertas en un panel web. Proyecto académico.', tags:['Python','Flask','Scapy','Linux'], url:GH+'netguard-ids'},
- {name:'Shadow-HoneyLog', side:'def', cat:'Defensa', short:'Honeypot SSH con reportes de intentos de acceso.', text:'Registra intentos fallidos de acceso SSH y genera un reporte con las direcciones IP y usuarios más repetidos.', tags:['Bash','Linux'], url:GH+'honeylog'},
- {name:'WiFi Audit Lab', side:'off', cat:'Auditoría', short:'Interfaz guiada para auditoría WPA/WPA2 en laboratorio.', text:'Aplicación académica que guía las fases de una auditoría con aircrack-ng, solo para redes propias o autorizadas.', tags:['Python','PyQt6','Linux'], url:GH+'wifi-audit-gui'},
- {name:'SENATEVIL', side:'off', cat:'Auditoría', short:'Kit de auditoría para sistemas Linux desde la terminal.', text:'Menú interactivo para revisar usuarios, permisos, registros, puertos e integridad de archivos, con informes en TXT y HTML.', tags:['Bash','Linux'], url:GH+'Kit-herramientas---Ciberseguridad'}
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
 ];
 const skills = {'Lenguajes':['Python','Bash','JavaScript','HTML','CSS'], 'Datos y sistemas':['PostgreSQL','Linux'], 'Redes':['Redes CCNA'], 'Pentesting':['Burp Suite','gobuster','subfinder','httpx'], 'Análisis forense':['Autopsy']};
 const offensiveTools = {'Reconocimiento':['subfinder','httpx','gobuster'], 'Pruebas web':['Burp Suite'], 'Redes inalámbricas':['aircrack-ng'], 'Automatización':['Python','Bash']};
 const certs = [
-<<<<<<< HEAD
  {file:'certificado-redhat.PNG', name:'Red Hat System Administration I (RH124)', date:'5 ago 2025', brand:'redhat'},
  {file:'certificado-ciscp.PNG', name:'Junior Cybersecurity Analyst Career Path', date:'4 jun 2025', brand:'cisco'},
  {file:'ciberseguridad.jpg', name:'Fundamentos de Ciberseguridad', date:'4 jun 2025', brand:'cisco'},
  {file:'ccna-switching.jpg', name:'CCNA: Conmutación, Enrutamiento y Redes Inalámbricas', date:'3 jun 2025', brand:'cisco'},
  {file:'ccna-redes.jpg', name:'CCNA: Introducción a las redes', date:'26 may 2025', brand:'cisco'},
-  {file:'python.jpg', name:'Fundamentos de Python 1', date:'2 oct 2024', brand:'python'}
+ {file:'python.jpg', name:'Fundamentos de Python 1', date:'2 oct 2024', brand:'python'}
 ];
 /* Diplomas de SENATI por primer puesto académico */
 const reconocimientos = [
@@ -62,34 +51,19 @@ function icon(name, cls = 'ico') {
  const file = TECH_ICON[name] || GROUP_ICON[name] || CAT_ICON[name];
  return file ? `<img class="${cls}" src="assets/icons/${file}.svg" alt="" aria-hidden="true" loading="lazy" width="16" height="16">` : '';
 }
-=======
- {file:'certificado-redhat.PNG', name:'Red Hat System Administration I (RH124)', date:'5 ago 2025'},
- {file:'certificado-ciscp.PNG', name:'Junior Cybersecurity Analyst Career Path', date:'4 jun 2025'},
- {file:'ciberseguridad.jpg', name:'Fundamentos de Ciberseguridad', date:'4 jun 2025'},
- {file:'ccna-switching.jpg', name:'CCNA: Conmutación, Enrutamiento y Redes Inalámbricas', date:'3 jun 2025'},
- {file:'ccna-redes.jpg', name:'CCNA: Introducción a las redes', date:'26 may 2025'},
-  {file:'python.jpg', name:'Fundamentos de Python 1', date:'2 oct 2024'}
-];
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
 
 /* Detalle de cada experiencia (texto en primera persona) */
 const experiences = {
  win:{
   img:'assets/experiencia-win.PNG', alt:'Panel de la plataforma ALFITELL',
   when:'17 ago – 4 dic 2026', title:'Win', role:'Prácticas en seguridad de la información',
-<<<<<<< HEAD
   logo:'W', logoTone:'win', tags:['shield','network','code'],
-=======
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
   detail:'En Win hice mis prácticas en seguridad de la información. Me encargué del monitoreo y la auditoría de la red, revisando el tráfico y los equipos para detectar comportamientos anómalos. Además desarrollé ALFITELL, una plataforma web de gestión con módulos de inventario, clientes e instalaciones, e integré un escáner de códigos de barras que registra los productos en tiempo real usando la cámara.'
  },
  innovated:{
   img:'assets/experiencia-innovated.PNG', alt:'Captura de auditoría de seguridad web',
   when:'16 feb – 19 jun 2026', title:'Corporación Tecnológica Innovated S.A.C.', role:'Pentester junior, auditoría de seguridad',
-<<<<<<< HEAD
   logo:'IT', logoTone:'innovated', tags:['bug','search','python'],
-=======
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
   detail:'En Corporación Tecnológica Innovated trabajé como pentester junior. Audité las aplicaciones web que desarrollaba la empresa combinando pruebas manuales con herramientas de automatización en Python. Documenté y reporté los errores y fallos que encontraba, priorizando su impacto para que el equipo pudiera corregirlos a tiempo.'
  }
 };
@@ -161,13 +135,9 @@ $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target!==d)return;co
 const expModal=$('#exp-modal'), expBody=$('#exp-modal-body');
 function openExperience(id){
  const e=experiences[id]; if(!e) return;
-<<<<<<< HEAD
  const tagNames={shield:'Seguridad',network:'Redes',code:'Desarrollo',bug:'Pentesting',search:'Auditoría web',python:'Python'};
  const tags=(e.tags||[]).map(t=>`<span><img class="ico" src="assets/icons/${t}.svg" alt="" aria-hidden="true">${tagNames[t]||t}</span>`).join('');
  expBody.innerHTML=`<div class="exp-detail"><figure class="exp-detail-media"><img src="${e.img}" alt="${e.alt}"></figure><div class="exp-detail-body"><div class="exp-detail-head"><span class="exp-logo exp-logo--${e.logoTone||''}" aria-hidden="true">${e.logo||''}</span><div class="exp-detail-id"><time>${e.when}</time><h3>${e.title}</h3></div></div><p class="sub">${e.role}</p><p>${e.detail}</p>${tags?`<div class="exp-tags">${tags}</div>`:''}</div></div>`;
-=======
- expBody.innerHTML=`<div class="exp-detail"><figure class="exp-detail-media"><img src="${e.img}" alt="${e.alt}"></figure><div class="exp-detail-body"><time>${e.when}</time><h3>${e.title}</h3><p class="sub">${e.role}</p><p>${e.detail}</p></div></div>`;
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
  expModal.showModal();
 }
 $$('[data-exp]').forEach(el=>{
@@ -178,7 +148,6 @@ $$('[data-exp]').forEach(el=>{
 
 /* Seguridad defensiva y ofensiva */
 function openProject(p){
-<<<<<<< HEAD
  const shots=p.images||[];const sideTxt=p.side==='def'?'Defensiva':'Ofensiva';
  const media=shots.length?`<figure class="project-media" data-label="${p.name}"><img class="project-shot" src="${shots[0]}" alt="${p.alt||p.name}" onerror="this.parentElement.classList.add('missing');this.remove()"><span class="project-media-tag">${sideTxt}</span>${shots.length>1?`<span class="project-count">1 / ${shots.length}</span>`:''}</figure>`:'';
  const thumbs=shots.length>1?`<div class="project-thumbs" role="group" aria-label="Capturas de ${p.name}">${shots.map((src,i)=>`<button type="button" class="project-thumb${i===0?' is-active':''}" data-shot="${src}" aria-label="Ver captura ${i+1} de ${p.name}"><img src="${src}" alt="" loading="lazy"></button>`).join('')}</div>`:'';
@@ -195,13 +164,6 @@ function projectCard(p){
  const b=document.createElement('button');b.className='pcard';
  const thumb=p.images&&p.images[0];
  b.innerHTML=`<span class="pcard-thumb">${thumb?`<img src="${thumb}" alt="" loading="lazy">`:''}</span><span class="pcard-main"><b>${p.name}</b><small>${p.short}</small><span class="pcard-chip">${icon(p.cat)}${p.cat}</span></span><span class="go">Ver<svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
-=======
- openModal(`<h3>${p.name}</h3><p>${p.text}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div>${p.url?`<a class="btn solid" href="${p.url}" target="_blank" rel="noopener">Abrir proyecto</a>`:''}`)
-}
-function projectCard(p){
- const b=document.createElement('button');b.className='pcard';
- b.innerHTML=`<span><b>${p.name}</b><small>${p.short}</small></span><span class="go">Ver →</span>`;
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
  b.onclick=()=>openProject(p);return b
 }
 function renderSides(){
@@ -209,19 +171,11 @@ function renderSides(){
  $('#offProjects').replaceChildren(...projects.filter(p=>p.side==='off').map(projectCard));
  $('#defSkills').replaceChildren(...Object.entries(skills).filter(([g])=>g!=='Pentesting').map(([g,list])=>{
   const d=document.createElement('div');d.className='skill-group';
-<<<<<<< HEAD
   d.innerHTML=`<h4>${icon(g,'group-ico')}${g}</h4><div class="skill-chips">${list.map(s=>`<span>${icon(s)}${s}</span>`).join('')}</div>`;return d
  }));
  $('#offTools').replaceChildren(...Object.entries(offensiveTools).map(([g,list])=>{
   const d=document.createElement('div');d.className='tool-group';
   d.innerHTML=`<h4>${icon(g,'group-ico')}${g}</h4><div class="tool-chips">${list.map(s=>`<span>${icon(s)}${s}</span>`).join('')}</div>`;return d
-=======
-  d.innerHTML=`<h4>${g}</h4><div class="skill-chips">${list.map(s=>`<span>${s}</span>`).join('')}</div>`;return d
- }));
- $('#offTools').replaceChildren(...Object.entries(offensiveTools).map(([g,list])=>{
-  const d=document.createElement('div');d.className='tool-group';
-  d.innerHTML=`<h4>${g}</h4><div class="tool-chips">${list.map(s=>`<span>${s}</span>`).join('')}</div>`;return d
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
  }));
 }
 renderSides();
@@ -246,7 +200,6 @@ $$('[data-lado]').forEach(b=>b.onclick=()=>showLado(b.dataset.lado));
 $$('[data-volver]').forEach(b=>b.onclick=()=>resetLado());
 
 /* Certificados */
-<<<<<<< HEAD
 certs.forEach(c=>{const b=document.createElement('button');b.className='cert';b.innerHTML=`<span class="cert-issuer"><img src="assets/icons/${c.brand}.svg" alt="" aria-hidden="true" loading="lazy"></span><img src="assets/${c.file}" alt="Certificado ${c.name}" loading="lazy"><b>${c.name}</b><small>${c.date}</small>`;
  b.onclick=()=>openModal(`<img src="assets/${c.file}" alt="Certificado ${c.name}">`);$('#certList').append(b)});
 
@@ -258,23 +211,12 @@ reconocimientos.forEach(r=>{const b=document.createElement('button');b.className
 /* Terminal */
 const answers={
  help:'Comandos: whoami, skills, experiencia, proyectos, certificados, reconocimientos, contacto, tema, clear',
-=======
-certs.forEach(c=>{const b=document.createElement('button');b.className='cert';b.innerHTML=`<img src="assets/${c.file}" alt="Certificado ${c.name}" loading="lazy"><b>${c.name}</b><small>${c.date}</small>`;
- b.onclick=()=>openModal(`<img src="assets/${c.file}" alt="Certificado ${c.name}">`);$('#certList').append(b)});
-
-/* Terminal */
-const answers={
- help:'Comandos: whoami, skills, experiencia, proyectos, certificados, contacto, tema, clear',
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
-  whoami:'Fabio Santos Narváez Díaz\nPentester Junior, Trujillo, Perú.',
+ whoami:'Fabio Santos Narváez Díaz\nPentester Junior, Trujillo, Perú.',
  skills:Object.entries(skills).map(([k,v])=>`${k}: ${v.join(', ')}`).join('\n'),
  experiencia:'Win (2026): seguridad de la información\nInnovated (2026): auditoría de seguridad',
  proyectos:projects.map(p=>'- '+p.name).join('\n'),
  certificados:certs.map(c=>'- '+c.name).join('\n'),
-<<<<<<< HEAD
  reconocimientos:reconocimientos.map(r=>`- Primer puesto académico · ${r.sem}`).join('\n'),
-=======
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
  contacto:'fazzztos11@gmail.com\ngithub.com/fzzzman11'
 };
 function say(text,cls){const d=document.createElement('div');d.textContent=text;if(cls)d.className=cls;$('#out').append(d);$('#out').scrollTop=1e6}
@@ -316,9 +258,6 @@ reveal('.off-sub');
 reveal('.pcard',$('#offProjects'));
 reveal('.exp-card');
 reveal('.cert',$('#certList'));
-<<<<<<< HEAD
 reveal('.recon-card',$('#reconList'));
-=======
->>>>>>> 05f3abc43cae867b04a03689713fc0660e460e9e
 reveal('#sobre .two > div');
 reveal('#contacto .two > div');
