@@ -21,13 +21,17 @@
 <div id="progress"></div>
 <header>
   <a class="logo" href="#inicio"><img src="assets/logo.svg" alt="" width="32" height="32">fazzztos</a>
-  <nav id="nav">
-    <a href="#sobre">Sobre mí</a><a href="#experiencia">Experiencia</a><a href="#lados">Seguridad</a><a href="#certificados">Certificados</a><a href="#contacto">Contacto</a>
+  <nav id="nav" aria-label="Navegación principal">
+    <a href="#sobre">Sobre mí</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#lados">Seguridad</a>
+    <a href="#certificados">Certificados</a>
+    <a href="#contacto">Contacto</a>
   </nav>
   <div class="tools">
-    <button id="openCmd" title="Buscar (Ctrl+K)">Buscar <kbd>Ctrl K</kbd></button>
-    <button id="theme">Modo oscuro</button>
-    <button id="menu" aria-expanded="false">Menú</button>
+    <button type="button" id="openCmd" title="Buscar (Ctrl+K)">Buscar <kbd>Ctrl K</kbd></button>
+    <button type="button" id="theme">Modo oscuro</button>
+    <button type="button" id="menu" aria-expanded="false">Menú</button>
   </div>
 </header>
 
@@ -38,7 +42,11 @@
     <h1><span>Fabio Santos</span><span>Narváez Díaz</span></h1>
     <p class="role">Soy <b id="typed">Pentester Junior</b><i class="caret"></i></p>
     <p class="lead">Audito aplicaciones web y redes, detecto vulnerabilidades y automatizo pruebas con herramientas propias. Trabajo con un enfoque práctico y reportes claros.</p>
-    <div class="actions"><a class="btn solid" href="#lados">Elegir un lado</a><a class="btn" href="#contacto">Contactarme</a><a class="btn" href="cv.html" target="_blank" rel="noopener">Descargar CV</a></div>
+    <div class="actions">
+      <a class="btn solid" href="#lados">Elegir un lado</a>
+      <a class="btn" href="#contacto">Contactarme</a>
+      <a class="btn" href="cv.html" target="_blank" rel="noopener">Descargar CV</a>
+    </div>
   </div>
   <figure class="photo"><div id="avatar"><span>FN</span></div><figcaption>Trujillo, Perú</figcaption></figure>
   <p class="hint">Mueve el cursor o toca la pantalla para explorar la red.</p>
@@ -50,13 +58,23 @@
     <div>
       <p class="big">Convierto la seguridad ofensiva en decisiones: auditorías, hallazgos y reportes accionables.</p>
       <p>Me especializo en pentesting de aplicaciones web y redes. Audito, detecto vulnerabilidades y automatizo pruebas con herramientas propias para que las empresas anticipen riesgos antes de que se conviertan en incidentes. Mi meta es construir una empresa de ciberseguridad en el Perú.</p>
-      <dl><div><dt>Enfoque</dt><dd>Pentesting web y de redes</dd></div><div><dt>Especialidad</dt><dd>Seguridad ofensiva</dd></div><div><dt>Ubicación</dt><dd>Trujillo, Perú</dd></div><div><dt>Idiomas</dt><dd>Español · Inglés intermedio</dd></div></dl>
+      <dl>
+        <div><dt>Enfoque</dt><dd>Pentesting web y de redes</dd></div>
+        <div><dt>Especialidad</dt><dd>Seguridad ofensiva</dd></div>
+        <div><dt>Ubicación</dt><dd>Trujillo, Perú</dd></div>
+        <div><dt>Idiomas</dt><dd>Español · Inglés intermedio</dd></div>
+      </dl>
     </div>
     <div class="term">
       <div class="term-bar">Terminal interactiva</div>
       <div id="out" aria-live="polite"></div>
       <form id="termForm"><label for="cmd">$</label><input id="cmd" autocomplete="off" spellcheck="false" placeholder="escribe help"></form>
-      <div class="chips"><button data-cmd="whoami">whoami</button><button data-cmd="skills">skills</button><button data-cmd="proyectos">proyectos</button><button data-cmd="contacto">contacto</button></div>
+      <div class="chips">
+        <button type="button" data-cmd="whoami">whoami</button>
+        <button type="button" data-cmd="skills">skills</button>
+        <button type="button" data-cmd="proyectos">proyectos</button>
+        <button type="button" data-cmd="contacto">contacto</button>
+      </div>
     </div>
   </div>
 </section>
@@ -69,7 +87,11 @@
         <time>17 ago – 4 dic 2026</time>
         <h3>Win</h3>
         <p class="sub">Prácticas en seguridad de la información</p>
-        <ul><li>Monitoreo y auditoría de la red.</li><li>Desarrollo de ALFITELL, una plataforma web de gestión.</li><li>Escáner de códigos de barras con cámara que registra productos en la plataforma.</li></ul>
+        <ul>
+          <li>Monitoreo y auditoría de la red.</li>
+          <li>Desarrollo de ALFITELL, una plataforma web de gestión.</li>
+          <li>Escáner de códigos de barras con cámara que registra productos en la plataforma.</li>
+        </ul>
       </div>
       <figure class="exp-media" data-label="Captura de ALFITELL">
         <img src="assets/experiencia-win.PNG" alt="Panel de la plataforma ALFITELL" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
@@ -81,7 +103,11 @@
         <time>16 feb – 19 jun 2026</time>
         <h3>Corporación Tecnológica Innovated S.A.C.</h3>
         <p class="sub">Pentester junior, auditoría de seguridad</p>
-        <ul><li>Auditoría de las aplicaciones web desarrolladas por la empresa.</li><li>Herramientas de automatización, principalmente en Python.</li><li>Detección y reporte de errores y fallos en las aplicaciones.</li></ul>
+        <ul>
+          <li>Auditoría de las aplicaciones web desarrolladas por la empresa.</li>
+          <li>Herramientas de automatización, principalmente en Python.</li>
+          <li>Detección y reporte de errores y fallos en las aplicaciones.</li>
+        </ul>
       </div>
       <figure class="exp-media" data-label="Captura de auditoría de seguridad">
         <img src="assets/experiencia-innovated.PNG" alt="Captura de auditoría de seguridad web" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
@@ -98,14 +124,14 @@
     <p>Proteger o atacar. Elige un lado y todo el sitio cambia de ambiente: cielo claro para la defensa, infierno oscuro para la ofensiva.</p>
   </div>
   <div class="lados-grid">
-    <button class="lado lado--def" data-lado="def" aria-label="Ver seguridad defensiva">
+    <button type="button" class="lado lado--def" data-lado="def" aria-label="Ver seguridad defensiva">
       <span class="lado-num" aria-hidden="true">01</span>
       <span class="lado-kicker">El lado bueno · Cielo</span>
       <span class="lado-title">Defensiva</span>
       <span class="lado-desc">Proteger, detectar y responder. Proyectos y habilidades para mantener los sistemas seguros.</span>
       <span class="lado-cta">Entrar al cielo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     </button>
-    <button class="lado lado--off" data-lado="off" aria-label="Ver seguridad ofensiva">
+    <button type="button" class="lado lado--off" data-lado="off" aria-label="Ver seguridad ofensiva">
       <span class="lado-num" aria-hidden="true">02</span>
       <span class="lado-kicker">El lado oscuro · Infierno</span>
       <span class="lado-title">Ofensiva</span>
@@ -117,7 +143,7 @@
 
 <section id="defensiva" class="side side--def" hidden>
   <div class="wrap">
-    <button class="back-lado" data-volver>← Elegir otro lado</button>
+    <button type="button" class="back-lado" data-volver>← Elegir otro lado</button>
     <div class="side-head">
       <span class="side-eyebrow">El lado bueno</span>
       <h2>Seguridad Defensiva</h2>
@@ -138,7 +164,7 @@
 
 <section id="ofensiva" class="side side--off" hidden>
   <div class="wrap">
-    <button class="back-lado" data-volver>← Elegir otro lado</button>
+    <button type="button" class="back-lado" data-volver>← Elegir otro lado</button>
     <div class="side-head">
       <span class="side-eyebrow">El lado oscuro</span>
       <h2>Seguridad Ofensiva</h2>
@@ -173,7 +199,7 @@
       <p>Revisa o descarga mi currículum completo con experiencia, habilidades, proyectos y certificados.</p>
       <div class="actions">
         <a class="btn solid" href="cv.html" target="_blank" rel="noopener">Ver / Descargar CV</a>
-        <button class="btn" id="copy">Copiar correo</button>
+        <button type="button" class="btn" id="copy">Copiar correo</button>
       </div>
     </div>
   </div>
@@ -181,28 +207,73 @@
 </main>
 <footer>Fabio Santos Narváez Díaz, 2026. <a href="#inicio">Volver arriba</a></footer>
 
-<dialog id="exp-modal"><button class="close" id="exp-close" aria-label="Cerrar">Cerrar</button><div id="exp-modal-body"></div></dialog>
-<dialog id="modal"><button class="close">Cerrar</button><div id="modalBody"></div></dialog>
+<dialog id="exp-modal"><button type="button" class="close" id="exp-close" aria-label="Cerrar">Cerrar</button><div id="exp-modal-body"></div></dialog>
+<dialog id="modal"><button type="button" class="close" aria-label="Cerrar">Cerrar</button><div id="modalBody"></div></dialog>
 <dialog id="palette"><input id="search" placeholder="¿A dónde quieres ir?" aria-label="Buscar"><ul id="results"></ul></dialog>
 <div id="toast" role="status"></div>
 <script src="script.js"></script>
 <script>
-setTimeout(()=>{
- const q=s=>document.querySelector(s);
- const st=document.createElement('style');st.textContent='*{transition:none!important;animation:none!important;scroll-behavior:auto!important}';document.head.appendChild(st);
- const out={};
- out.navLinks=[...document.querySelectorAll('#nav a')].map(a=>a.hash);
- q('[data-lado="def"]').click();
- out.def1={mode:document.documentElement.dataset.mode,theme:document.documentElement.dataset.theme,defHidden:q('#defensiva').hidden,offHidden:q('#ofensiva').hidden};
- out.def1.navOn=[...document.querySelectorAll('#nav a.on')].map(a=>a.textContent);
- q('#defensiva [data-volver]').click();
- out.reset={mode:document.documentElement.dataset.mode||null,defHidden:q('#defensiva').hidden,offHidden:q('#ofensiva').hidden};
- q('[data-lado="off"]').click();
- out.off={mode:document.documentElement.dataset.mode,theme:document.documentElement.dataset.theme,defHidden:q('#defensiva').hidden,offHidden:q('#ofensiva').hidden};
- q('#theme').click();
- out.flipWhileOpen={mode:document.documentElement.dataset.mode||null,theme:document.documentElement.dataset.theme,defHidden:q('#defensiva').hidden,offHidden:q('#ofensiva').hidden};
- out.doc=[document.documentElement.scrollWidth,window.innerWidth];
- const s=document.createElement('script');s.type='application/json';s.id='testdata';s.textContent=JSON.stringify(out);document.body.appendChild(s);
-},3800);
-</script></body>
+setTimeout(() => {
+  const q = s => document.querySelector(s);
+  const st = document.createElement('style');
+  st.textContent = '*{transition:none!important;animation:none!important;scroll-behavior:auto!important}';
+  document.head.appendChild(st);
+
+  if (typeof closeIntro === 'function') closeIntro();
+  if (typeof onScroll === 'function') onScroll();
+
+  const out = {};
+  out.navLinks = [...document.querySelectorAll('#nav a')].map(a => a.hash);
+  out.initial = {
+    mode: document.documentElement.dataset.mode || null,
+    theme: document.documentElement.dataset.theme || null,
+    defHidden: q('#defensiva').hidden,
+    offHidden: q('#ofensiva').hidden
+  };
+
+  q('[data-lado="def"]').click();
+  if (typeof onScroll === 'function') onScroll();
+  out.def1 = {
+    mode: document.documentElement.dataset.mode,
+    theme: document.documentElement.dataset.theme,
+    defHidden: q('#defensiva').hidden,
+    offHidden: q('#ofensiva').hidden,
+    navOn: [...document.querySelectorAll('#nav a.on')].map(a => a.textContent)
+  };
+
+  q('#defensiva [data-volver]').click();
+  if (typeof onScroll === 'function') onScroll();
+  out.reset = {
+    mode: document.documentElement.dataset.mode || null,
+    defHidden: q('#defensiva').hidden,
+    offHidden: q('#ofensiva').hidden
+  };
+
+  q('[data-lado="off"]').click();
+  if (typeof onScroll === 'function') onScroll();
+  out.off = {
+    mode: document.documentElement.dataset.mode,
+    theme: document.documentElement.dataset.theme,
+    defHidden: q('#defensiva').hidden,
+    offHidden: q('#ofensiva').hidden
+  };
+
+  q('#theme').click();
+  if (typeof onScroll === 'function') onScroll();
+  out.flipWhileOpen = {
+    mode: document.documentElement.dataset.mode || null,
+    theme: document.documentElement.dataset.theme,
+    defHidden: q('#defensiva').hidden,
+    offHidden: q('#ofensiva').hidden
+  };
+
+  out.doc = [document.documentElement.scrollWidth, window.innerWidth];
+  const s = document.createElement('script');
+  s.type = 'application/json';
+  s.id = 'testdata';
+  s.textContent = JSON.stringify(out);
+  document.body.appendChild(s);
+}, 3800);
+</script>
+</body>
 </html>
